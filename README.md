@@ -20,9 +20,15 @@ Here are some ideas to get you started:
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/kl2600030090/kl2600030090/tree/master/0011-container-with-most-water) |
 | [0283-move-zeroes](https://github.com/kl2600030090/kl2600030090/tree/master/0283-move-zeroes) |
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/kl2600030090/kl2600030090/tree/master/0011-container-with-most-water) |
 | [0283-move-zeroes](https://github.com/kl2600030090/kl2600030090/tree/master/0283-move-zeroes) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/kl2600030090/kl2600030090/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
