@@ -38,6 +38,7 @@ Here are some ideas to get you started:
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/kl2600030090/kl2600030090/tree/master/0011-container-with-most-water) |
+| [0027-remove-element](https://github.com/kl2600030090/kl2600030090/tree/master/0027-remove-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/kl2600030090/kl2600030090/tree/master/0209-minimum-size-subarray-sum) |
 | [0283-move-zeroes](https://github.com/kl2600030090/kl2600030090/tree/master/0283-move-zeroes) |
 | [0713-subarray-product-less-than-k](https://github.com/kl2600030090/kl2600030090/tree/master/0713-subarray-product-less-than-k) |
@@ -47,6 +48,7 @@ Here are some ideas to get you started:
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/kl2600030090/kl2600030090/tree/master/0011-container-with-most-water) |
+| [0027-remove-element](https://github.com/kl2600030090/kl2600030090/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/kl2600030090/kl2600030090/tree/master/0283-move-zeroes) |
 ## Greedy
 |  |
