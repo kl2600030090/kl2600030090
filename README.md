@@ -77,4 +77,12 @@ Here are some ideas to get you started:
 | [0209-minimum-size-subarray-sum](https://github.com/kl2600030090/kl2600030090/tree/master/0209-minimum-size-subarray-sum) |
 | [0713-subarray-product-less-than-k](https://github.com/kl2600030090/kl2600030090/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/kl2600030090/kl2600030090/tree/master/1004-max-consecutive-ones-iii) |
+## Math
+|  |
+| ------- |
+| [0326-power-of-three](https://github.com/kl2600030090/kl2600030090/tree/master/0326-power-of-three) |
+## Recursion
+|  |
+| ------- |
+| [0326-power-of-three](https://github.com/kl2600030090/kl2600030090/tree/master/0326-power-of-three) |
 <!---LeetCode Topics End-->
