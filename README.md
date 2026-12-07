@@ -3,7 +3,7 @@
 
 Here are my details to include 
 - GitHub Username: kl2600030090
-- Name / Headline: [Your Name & Role, e.g., Computer Science Student | Java & DSA Enthusiast]
+- Name / Headline: [ K.Sohith kumar  & Role, e.g., Computer Science Student | Java & DSA Enthusiast]
 - Current Focus: Practicing Data Structures & Algorithms in Java (LeetCode) and building foundational software engineering projects.
 - Tech Stack & Tools: Java, Git, GitHub, [Add any other languages/tools like HTML, CSS, Python, SQL]
 - Links: LinkedIn ([Your LinkedIn URL]), LeetCode ([Your LeetCode URL])
