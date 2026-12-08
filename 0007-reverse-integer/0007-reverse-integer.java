@@ -10,7 +10,7 @@ class Solution {
             if(rev > Integer.MAX_VALUE / 10 || (rev == Integer.MAX_VALUE / 10 && digits > 7)){
                 return 0;
             }
-             if(rev < Integer.MIN_VALUE / 10 || (rev == Integer.MAX_VALUE / 10 && digits < -8)){
+             if(rev < Integer.MIN_VALUE / 10 || (rev == Integer.MIN_VALUE / 10 && digits < -8)){
                 return 0;
             }
             int nextRev = rev*10 + digits;
