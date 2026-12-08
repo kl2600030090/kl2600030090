@@ -81,6 +81,7 @@ Here are some ideas to get you started:
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/kl2600030090/kl2600030090/tree/master/0007-reverse-integer) |
 | [0326-power-of-three](https://github.com/kl2600030090/kl2600030090/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/kl2600030090/kl2600030090/tree/master/0342-power-of-four) |
 ## Recursion
