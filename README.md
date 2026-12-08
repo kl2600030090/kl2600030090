@@ -82,10 +82,12 @@ Here are some ideas to get you started:
 |  |
 | ------- |
 | [0326-power-of-three](https://github.com/kl2600030090/kl2600030090/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/kl2600030090/kl2600030090/tree/master/0342-power-of-four) |
 ## Recursion
 |  |
 | ------- |
 | [0326-power-of-three](https://github.com/kl2600030090/kl2600030090/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/kl2600030090/kl2600030090/tree/master/0342-power-of-four) |
 ## Backtracking
 |  |
 | ------- |
@@ -94,4 +96,5 @@ Here are some ideas to get you started:
 |  |
 | ------- |
 | [0078-subsets](https://github.com/kl2600030090/kl2600030090/tree/master/0078-subsets) |
+| [0342-power-of-four](https://github.com/kl2600030090/kl2600030090/tree/master/0342-power-of-four) |
 <!---LeetCode Topics End-->
