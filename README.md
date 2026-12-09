@@ -84,11 +84,13 @@ Here are some ideas to get you started:
 | [0007-reverse-integer](https://github.com/kl2600030090/kl2600030090/tree/master/0007-reverse-integer) |
 | [0326-power-of-three](https://github.com/kl2600030090/kl2600030090/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/kl2600030090/kl2600030090/tree/master/0342-power-of-four) |
+| [1922-count-good-numbers](https://github.com/kl2600030090/kl2600030090/tree/master/1922-count-good-numbers) |
 ## Recursion
 |  |
 | ------- |
 | [0326-power-of-three](https://github.com/kl2600030090/kl2600030090/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/kl2600030090/kl2600030090/tree/master/0342-power-of-four) |
+| [1922-count-good-numbers](https://github.com/kl2600030090/kl2600030090/tree/master/1922-count-good-numbers) |
 ## Backtracking
 |  |
 | ------- |
