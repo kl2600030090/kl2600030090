@@ -50,6 +50,7 @@ Here are some ideas to get you started:
 | ------- |
 | [0011-container-with-most-water](https://github.com/kl2600030090/kl2600030090/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/kl2600030090/kl2600030090/tree/master/0027-remove-element) |
+| [0125-valid-palindrome](https://github.com/kl2600030090/kl2600030090/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/kl2600030090/kl2600030090/tree/master/0283-move-zeroes) |
 ## Greedy
 |  |
@@ -100,4 +101,8 @@ Here are some ideas to get you started:
 | ------- |
 | [0078-subsets](https://github.com/kl2600030090/kl2600030090/tree/master/0078-subsets) |
 | [0342-power-of-four](https://github.com/kl2600030090/kl2600030090/tree/master/0342-power-of-four) |
+## String
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/kl2600030090/kl2600030090/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
