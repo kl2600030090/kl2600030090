@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D97706,50:F59E0B,100:FDE047&height=200&section=header&text=K.%20Sohith%20Kumar&fontSize=44&fontColor=111827&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20Undergraduate%20%E2%80%A2%20KL%20University&descAlignY=60&descSize=18&descColor=1F2937" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,45:7B2CBF,100:F72585&height=215&section=header&text=K.%20Sohith%20Kumar&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20Undergraduate%20%E2%80%A2%20KL%20University&descAlignY=60&descSize=18&descColor=F8F9FA" width="100%" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1000&color=FBBF24&center=true&vCenter=true&width=680&lines=Java+%26+Data+Structures+Enthusiast+%F0%9F%94%A5;Solving+Algorithmic+Patterns+on+LeetCode+%E2%9A%A1;Building+Clean%2C+Scalable+Software+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1000&color=00F5D4&center=true&vCenter=true&width=680&lines=Java+%26+Data+Structures+Enthusiast+%F0%9F%94%A5;Solving+Algorithmic+Patterns+on+LeetCode+%E2%9A%A1;Building+Clean%2C+Scalable+Software+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </div>
 
