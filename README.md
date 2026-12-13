@@ -52,6 +52,7 @@ Here are some ideas to get you started:
 | [0027-remove-element](https://github.com/kl2600030090/kl2600030090/tree/master/0027-remove-element) |
 | [0125-valid-palindrome](https://github.com/kl2600030090/kl2600030090/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/kl2600030090/kl2600030090/tree/master/0283-move-zeroes) |
+| [0344-reverse-string](https://github.com/kl2600030090/kl2600030090/tree/master/0344-reverse-string) |
 ## Greedy
 |  |
 | ------- |
@@ -105,4 +106,5 @@ Here are some ideas to get you started:
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/kl2600030090/kl2600030090/tree/master/0125-valid-palindrome) |
+| [0344-reverse-string](https://github.com/kl2600030090/kl2600030090/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
