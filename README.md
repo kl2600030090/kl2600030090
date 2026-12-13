@@ -1,10 +1,8 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:1E3A8A,100:0284C7&height=175&section=header&text=K.%20Sohith%20Kumar&fontSize=42&fontColor=F8FAFC&animation=fadeIn&fontAlignY=42&desc=B.Tech%20CSE%20Undergraduate%20%E2%80%A2%20KL%20University&descAlignY=66&descSize=17&descColor=7DD3FC" width="100%" />
-
-  <br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D97706,50:F59E0B,100:FDE047&height=200&section=header&text=K.%20Sohith%20Kumar&fontSize=44&fontColor=111827&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20Undergraduate%20%E2%80%A2%20KL%20University&descAlignY=60&descSize=18&descColor=1F2937" width="100%" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Software+Engineering+%26+Java+Developer+%F0%9F%92%BB;Algorithmic+Problem+Solver+on+LeetCode+%E2%9A%A1;Building+Clean%2C+Scalable+Systems+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1000&color=FBBF24&center=true&vCenter=true&width=680&lines=Java+%26+Data+Structures+Enthusiast+%F0%9F%94%A5;Solving+Algorithmic+Patterns+on+LeetCode+%E2%9A%A1;Building+Clean%2C+Scalable+Software+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </div>
 
@@ -18,14 +16,14 @@ Computer Science undergraduate at **KL University** specializing in **Java**, **
 ### 🛠️ Core Tech Stack & Tools
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Java-0F172A?style=for-the-badge&logo=openjdk&logoColor=38BDF8" alt="Java" />
-  <img src="https://img.shields.io/badge/C-0F172A?style=for-the-badge&logo=c&logoColor=7DD3FC" alt="C" />
-  <img src="https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=7DD3FC" alt="SQL" />
-  <img src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=38BDF8" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Eclipse_IDE-0F172A?style=for-the-badge&logo=eclipse&logoColor=7DD3FC" alt="Eclipse" />
-  <img src="https://img.shields.io/badge/Linux-0F172A?style=for-the-badge&logo=linux&logoColor=38BDF8" alt="Linux" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-E34F26?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Eclipse_IDE-2C2255?style=for-the-badge&logo=eclipse&logoColor=white" alt="Eclipse" />
+  <img src="https://img.shields.io/badge/Linux-10B981?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
 </p>
 
 | Engineering Area | Key Skills & Concepts |
@@ -43,7 +41,7 @@ Consistent, pattern-driven practice in **Java** emphasizing edge-case coverage a
 - **Primary Patterns:** Sliding Window, Backtracking, Bit Manipulation, Linear & Tree-Based Data Structures
 
 <div align="center">
-  <img src="https://leetcard.jacoblin.cool/kl2600030090?theme=nord&font=JetBrains%20Mono&ext=heatmap&border=0&radius=10" alt="LeetCode Stats" />
+  <img src="https://leetcard.jacoblin.cool/kl2600030090?theme=radical&font=JetBrains%20Mono&ext=heatmap&border=0&radius=12" alt="LeetCode Stats" />
 </div>
 
 ---
@@ -56,17 +54,17 @@ Consistent, pattern-driven practice in **Java** emphasizing edge-case coverage a
 
 ### 📊 GitHub Engineering Metrics
 <div align="center">
-  <img height="168em" src="https://github-readme-stats.vercel.app/api?username=kl2600030090&show_icons=true&bg_color=0F172A&title_color=38BDF8&icon_color=7DD3FC&text_color=E2E8F0&border_color=1E293B&border_radius=10&include_all_commits=true&count_private=true" />
-  <img height="168em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kl2600030090&layout=compact&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0&border_color=1E293B&border_radius=10" />
+  <img height="168em" src="https://github-readme-stats.vercel.app/api?username=kl2600030090&show_icons=true&bg_color=0D1117&title_color=10B981&icon_color=34D399&text_color=E2E8F0&border_color=059669&border_radius=12&include_all_commits=true&count_private=true" />
+  <img height="168em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kl2600030090&layout=compact&bg_color=0D1117&title_color=A855F7&text_color=E2E8F0&border_color=7E22CE&border_radius=12" />
 </div>
 
 ---
 
-### 🤝 Connect
+### 🤝 Connect With Me
 <p align="left">
-  <a href="https://github.com/kl2600030090"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" /></a>
-  <a href="https://leetcode.com/u/kl2600030090/"><img src="https://img.shields.io/badge/LeetCode-0F172A?style=for-the-badge&logo=leetcode&logoColor=7DD3FC" /></a>
-  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" /></a>
+  <a href="https://github.com/kl2600030090"><img src="https://img.shields.io/badge/GitHub-EC4899?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/kl2600030090/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0284C7,50:1E3A8A,100:0F172A&height=40&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:8B5CF6,100:EC4899&height=95&section=footer" width="100%" />
