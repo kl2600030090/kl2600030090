@@ -1,64 +1,70 @@
-# K. Sohith Kumar
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:92FE9D&height=200&section=header&text=K.%20Sohith%20Kumar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20Undergraduate%20|%20KL%20University&descAlignY=58&descSize=18" width="100%" />
 
-**B.Tech Computer Science Undergraduate | KL University**  
-*Software Engineering • Data Structures & Algorithms • Java Development*
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D2FF&center=true&vCenter=true&width=650&lines=Java+%26+DSA+Enthusiast+%F0%9F%9A%80;Solving+Algorithmic+Patterns+on+LeetCode+%F0%9F%A7%A0;Building+Clean%2C+Scalable+Software+%F0%9F%92%BB" alt="Typing SVG" />
+  </a>
+</div>
 
 ---
 
-### Executive Summary
-
+### 🧑‍💻 Executive Summary
 Computer Science undergraduate at **KL University** focused on writing clean, efficient, and well-structured code. Dedicated to mastering core algorithmic problem-solving patterns, object-oriented design in Java, and disciplined version-controlled development workflows.
 
 ---
 
-### Technical Competencies
+### 🛠️ Technical Competencies
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Eclipse_IDE-2C2255?style=for-the-badge&logo=eclipse&logoColor=white" alt="Eclipse" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+</p>
 
 | Domain | Technologies & Concepts |
 | :--- | :--- |
-| **Programming Languages** | Java, C, Python, SQL |
 | **Algorithmic Patterns** | Recursion & Backtracking, Two Pointers, Sliding Window, Bit Manipulation, Arrays & Strings |
 | **Core Foundations** | Data Structures & Algorithms, Object-Oriented Programming (OOP), Time & Space Complexity ($O(n)$) |
-| **Tools & Environments** | Git, GitHub, Eclipse IDE, Logisim-evolution, Linux |
+| **Hardware & Logic** | Digital Design & Computer Architecture, Logisim-evolution |
 
 ---
 
-### Algorithmic Problem Solving & LeetCode
+### 🧩 Algorithmic Problem Solving & LeetCode
+I practice consistent, pattern-based problem solving in **Java** with an emphasis on edge-case analysis and optimal time/space complexity.
 
-I practice consistent, pattern-based problem solving with an emphasis on edge-case analysis and optimal time/space complexity.
-
-- **Primary Language:** Java
+- **Coding Profile:** [LeetCode (@kl2600030090)](https://leetcode.com/u/kl2600030090/) *(Update URL if your LeetCode username differs)*
 - **Focus Areas:** Sliding Window, Backtracking, Bit Manipulation, Linear & Non-Linear Data Structures
-- **Coding Profile:** [LeetCode Profile](https://leetcode.com/u/YOUR_LEETCODE_USERNAME/)
-- **Solutions Archive:** [Java DSA & LeetCode Repository](https://github.com/kl2600030090)
 
+<div align="center">
+  <img src="https://leetcard.jacoblin.cool/kl2600030090?theme=tokyonight&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
+</div>
+
+---
+
+### 🚀 Selected Engineering Work
+- **[DSA & LeetCode Java Solutions](https://github.com/kl2600030090)** — Structured archive of algorithmic problems solved in Java, organized by underlying problem-solving patterns and documented with time and space complexity trade-offs.
+- **[Digital Logic & Hardware Architecture Labs](https://github.com/kl2600030090)** — Combinational and sequential circuit designs built and verified using Logisim-evolution, including modular multiplexer architectures and hardware logic implementations.
+
+---
+
+### 📊 GitHub Analytics
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=kl2600030090&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kl2600030090&layout=compact&theme=tokyonight" />
+</div>
+
+---
+
+### 🤝 Connect & Collaborate
 <p align="left">
-  <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Inter&ext=contest" alt="LeetCode Stats" />
+  <a href="https://github.com/kl2600030090"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/kl2600030090/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
----
-
-### Selected Engineering Work
-
-- **[DSA & LeetCode Java Solutions](https://github.com/kl2600030090)**  
-  Structured archive of algorithmic problems solved in Java, organized by underlying problem-solving patterns and documented with time and space complexity trade-offs.
-
-- **[Digital Logic & Hardware Architecture Labs](https://github.com/kl2600030090)**  
-  Combinational and sequential circuit designs built and verified using Logisim-evolution, including modular multiplexer architectures and hardware logic implementations.
-
----
-
-### GitHub Analytics
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=kl2600030090&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kl2600030090&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top Languages" />
-</p>
-
----
-
-### Connect & Collaborate
-
-[![GitHub](https://img.shields.io/badge/GitHub-kl2600030090-181717?style=flat-square&logo=github)](https://github.com/kl2600030090)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/YOUR_LINKEDIN_HANDLE)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/YOUR_LEETCODE_USERNAME/)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@example.com)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:92FE9D,100:00C9FF&height=100&section=footer" width="100%" />
