@@ -1,17 +1,1 @@
-Create a professional, recruiter-attracting GitHub profile README for K. Sohith Kumar (GitHub username: kl2600030090).
-
-Include these details:
-- Name & Headline: K. Sohith Kumar | B.Tech Computer Science Student | Java & DSA Enthusiast
-- Current Focus: Solving Data Structures & Algorithms problems in Java on LeetCode, learning Digital Design & Computer Architecture and Linear Algebra, and building clean software engineering projects.
-- Tech Stack & Tools: Java, Git, GitHub, Eclipse IDE, Logisim-evolution (plus space for additional languages/tools like SQL, HTML/CSS, or Python).
-- Links: Placeholders for LinkedIn, LeetCode, and Portfolio/GitHub repositories.
-
-Structure the README with:
-1. A clean, welcoming hero header and short intro.
-2. An "About Me" section with concise bullet points (what I'm currently learning, what I'm building/practicing, and what roles/internships I'm aiming for).
-3. A "Tech Stack & Tools" section using Shields.io badges (for-the-badge style).
-4. A "GitHub & Coding Stats" section with GitHub stats, top languages, and streak cards aligned neatly.
-5. A "Featured Projects & DSA Highlights" section showcasing Java DSA/LeetCode practice and room for upcoming projects.
-6. A "Connect With Me" footer with social badges.
-
-Keep the tone sharp, authentic, and easy for recruiters and engineering managers to scan in 30 seconds. Output clean, ready-to-paste Markdown.
+Create an eye-catching GitHub profile README in Markdown for me. My name is K Sohit Kumar. Start with a bold animated header using a typing animation and a short, memorable tagline. Add an About Me section: I am a first-year BTech student, good at Java, currently learning Data Structures and Algorithms and Digital Design and Computer Architecture, and always exploring new technologies. Add a Tech Stack section with colorful badges, a Currently Learning section, a GitHub stats card and streak card, a Projects section with placeholders for my best repositories, and a Connect With Me section with LinkedIn and email badges. End with a motivational quote. Use emojis, clean formatting, and a modern, professional style that makes visitors want to follow me and star my repositories."
