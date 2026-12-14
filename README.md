@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,50:6d28d9,100:db2777&height=230&section=header&text=K.%20Sohith%20Kumar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20CSE%20Undergraduate%20%E2%80%A2%20KL%20University&descSize=20&descAlignY=58&animation=fadeIn" alt="K. Sohith Kumar Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:78350f,50:b45309,100:f59e0b&height=230&section=header&text=K.%20Sohith%20Kumar&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20CSE%20Undergraduate%20%E2%80%A2%20KL%20University&descSize=20&descAlignY=58&animation=fadeIn" alt="K. Sohith Kumar Banner" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Clean%2C+Maintainable+Software;Solving+DSA+%26+Algorithmic+Problems+in+Java;Exploring+Digital+Logic+%26+Computer+Architecture" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=FBBF24&center=true&vCenter=true&width=650&lines=Building+Clean%2C+Maintainable+Software;Solving+DSA+%26+Algorithmic+Problems+in+Java;Exploring+Digital+Logic+%26+Computer+Architecture" alt="Typing SVG" />
   </a>
 </p>
 
@@ -60,12 +60,12 @@ Consistent, pattern-driven practice in **Java** emphasizing edge-case coverage a
 ## 📊 GitHub Engineering Metrics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kl2600030090&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kl2600030090&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=kl2600030090&show_icons=true&bg_color=0d1117&title_color=fbbf24&icon_color=f59e0b&text_color=f8fafc&border_color=b45309&v=2" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kl2600030090&background=0d1117&border=b45309&stroke=b45309&ring=fbbf24&fire=f59e0b&currStreakNum=fbbf24&sideNums=f8fafc&currStreakLabel=fbbf24&sideLabels=cbd5e1&dates=94a3b8&v=2" alt="GitHub Streak" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kl2600030090&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kl2600030090&layout=compact&bg_color=0d1117&title_color=fbbf24&text_color=f8fafc&border_color=b45309&v=2" alt="Top Languages" />
 </p>
 
 ---
