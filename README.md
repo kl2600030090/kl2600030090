@@ -1,10 +1,11 @@
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:92400e,50:d97706,100:f59e0b&height=230&section=header&text=K.%20Sohith%20Kumar&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20CSE%20Undergraduate%20%E2%80%A2%20KL%20University&descSize=20&descAlignY=58&animation=fadeIn" alt="K. Sohith Kumar Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4a0418,45:881337,80:e11d48,100:fb7185&height=230&section=header&text=K.%20Sohith%20Kumar&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20CSE%20Undergraduate%20%E2%80%A2%20KL%20University&descSize=20&descAlignY=58&animation=fadeIn" alt="K. Sohith Kumar Banner" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=FBBF24&center=true&vCenter=true&width=650&lines=Building+Clean%2C+Maintainable+Software;Solving+DSA+%26+Algorithmic+Problems+in+Java;Exploring+Digital+Logic+%26+Computer+Architecture" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=FB7185&center=true&vCenter=true&width=650&lines=Building+Clean%2C+Maintainable+Software;Solving+DSA+%26+Algorithmic+Problems+in+Java;Exploring+Digital+Logic+%26+Computer+Architecture" alt="Typing SVG" />
   </a>
 </p>
 
@@ -13,6 +14,14 @@
 ## 🧑‍💻 Overview
 
 Computer Science undergraduate at **KL University** specializing in **Java**, **Data Structures & Algorithms**, and disciplined software engineering. Focused on writing clean, maintainable code, optimizing algorithmic complexity, and building practical engineering projects.
+
+---
+
+## 📅 GitHub Contribution Graph
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/e11d48/kl2600030090" alt="kl2600030090's GitHub Contribution Graph" />
+</p>
 
 ---
 
