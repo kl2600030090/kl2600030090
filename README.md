@@ -1,6 +1,5 @@
 <div align="center">
-  ### 📅 Contribution Graph
-![kl2600030090's Github chart](https://ghchart.rshah.org/216e39/kl2600030090)
+ 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,45:7B2CBF,100:F72585&height=215&section=header&text=K.%20Sohith%20Kumar&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20Undergraduate%20%E2%80%A2%20KL%20University&descAlignY=60&descSize=18&descColor=F8F9FA" width="100%" />
 
   <a href="https://git.io/typing-svg">
