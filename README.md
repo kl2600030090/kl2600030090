@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,45:451a03,80:b45309,100:f59e0b&height=230&section=header&text=K.%20Sohith%20Kumar&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20CSE%20Undergraduate%20%E2%80%A2%20KL%20University&descSize=20&descAlignY=58&animation=fadeIn" alt="K. Sohith Kumar Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:92400e,50:d97706,100:f59e0b&height=230&section=header&text=K.%20Sohith%20Kumar&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20CSE%20Undergraduate%20%E2%80%A2%20KL%20University&descSize=20&descAlignY=58&animation=fadeIn" alt="K. Sohith Kumar Banner" />
 </p>
 
 <p align="center">
