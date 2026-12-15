@@ -80,3 +80,19 @@ Consistent, pattern-driven practice in **Java** emphasizing edge-case coverage a
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
 </p>
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0904-fruit-into-baskets](https://github.com/kl2600030090/kl2600030090/tree/master/0904-fruit-into-baskets) |
+## Hash Table
+|  |
+| ------- |
+| [0904-fruit-into-baskets](https://github.com/kl2600030090/kl2600030090/tree/master/0904-fruit-into-baskets) |
+## Sliding Window
+|  |
+| ------- |
+| [0904-fruit-into-baskets](https://github.com/kl2600030090/kl2600030090/tree/master/0904-fruit-into-baskets) |
+<!---LeetCode Topics End-->
