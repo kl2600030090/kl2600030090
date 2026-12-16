@@ -87,12 +87,26 @@ Consistent, pattern-driven practice in **Java** emphasizing edge-case coverage a
 |  |
 | ------- |
 | [0904-fruit-into-baskets](https://github.com/kl2600030090/kl2600030090/tree/master/0904-fruit-into-baskets) |
+| [2094-finding-3-digit-even-numbers](https://github.com/kl2600030090/kl2600030090/tree/master/2094-finding-3-digit-even-numbers) |
 ## Hash Table
 |  |
 | ------- |
 | [0904-fruit-into-baskets](https://github.com/kl2600030090/kl2600030090/tree/master/0904-fruit-into-baskets) |
+| [2094-finding-3-digit-even-numbers](https://github.com/kl2600030090/kl2600030090/tree/master/2094-finding-3-digit-even-numbers) |
 ## Sliding Window
 |  |
 | ------- |
 | [0904-fruit-into-baskets](https://github.com/kl2600030090/kl2600030090/tree/master/0904-fruit-into-baskets) |
+## Recursion
+|  |
+| ------- |
+| [2094-finding-3-digit-even-numbers](https://github.com/kl2600030090/kl2600030090/tree/master/2094-finding-3-digit-even-numbers) |
+## Sorting
+|  |
+| ------- |
+| [2094-finding-3-digit-even-numbers](https://github.com/kl2600030090/kl2600030090/tree/master/2094-finding-3-digit-even-numbers) |
+## Enumeration
+|  |
+| ------- |
+| [2094-finding-3-digit-even-numbers](https://github.com/kl2600030090/kl2600030090/tree/master/2094-finding-3-digit-even-numbers) |
 <!---LeetCode Topics End-->
