@@ -109,4 +109,8 @@ Consistent, pattern-driven practice in **Java** emphasizing edge-case coverage a
 |  |
 | ------- |
 | [2094-finding-3-digit-even-numbers](https://github.com/kl2600030090/kl2600030090/tree/master/2094-finding-3-digit-even-numbers) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/kl2600030090/kl2600030090/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
