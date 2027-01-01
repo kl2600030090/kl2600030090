@@ -87,6 +87,7 @@ Consistent, pattern-driven practice in **Java** emphasizing edge-case coverage a
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/kl2600030090/kl2600030090/tree/master/0001-two-sum) |
+| [0704-binary-search](https://github.com/kl2600030090/kl2600030090/tree/master/0704-binary-search) |
 | [0904-fruit-into-baskets](https://github.com/kl2600030090/kl2600030090/tree/master/0904-fruit-into-baskets) |
 | [2094-finding-3-digit-even-numbers](https://github.com/kl2600030090/kl2600030090/tree/master/2094-finding-3-digit-even-numbers) |
 ## Hash Table
@@ -115,4 +116,8 @@ Consistent, pattern-driven practice in **Java** emphasizing edge-case coverage a
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/kl2600030090/kl2600030090/tree/master/0009-palindrome-number) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/kl2600030090/kl2600030090/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
