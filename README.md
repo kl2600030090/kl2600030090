@@ -117,9 +117,11 @@ Consistent, pattern-driven practice in **Java** emphasizing edge-case coverage a
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/kl2600030090/kl2600030090/tree/master/0009-palindrome-number) |
+| [0069-sqrtx](https://github.com/kl2600030090/kl2600030090/tree/master/0069-sqrtx) |
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/kl2600030090/kl2600030090/tree/master/0069-sqrtx) |
 | [0374-guess-number-higher-or-lower](https://github.com/kl2600030090/kl2600030090/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/kl2600030090/kl2600030090/tree/master/0704-binary-search) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/kl2600030090/kl2600030090/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -127,4 +129,8 @@ Consistent, pattern-driven practice in **Java** emphasizing edge-case coverage a
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/kl2600030090/kl2600030090/tree/master/0374-guess-number-higher-or-lower) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/kl2600030090/kl2600030090/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
