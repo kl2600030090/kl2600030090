@@ -120,6 +120,11 @@ Consistent, pattern-driven practice in **Java** emphasizing edge-case coverage a
 ## Binary Search
 |  |
 | ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/kl2600030090/kl2600030090/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/kl2600030090/kl2600030090/tree/master/0704-binary-search) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/kl2600030090/kl2600030090/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/kl2600030090/kl2600030090/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
